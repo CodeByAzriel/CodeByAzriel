@@ -49,12 +49,7 @@ I’m fascinated by how **AI and tech innovations can simplify human tasks**, tu
 ## 🌐 Connect with Me
 [LinkedIn](https://www.linkedin.com/in/ria-azriel-bhugwandeen-350368274/) • [Email](mailto:riaazriel13@gmail.com)  
 
----
 
-## 📊 GitHub Stats
-![Ria's GitHub stats](https://github-readme-stats.vercel.app/api?username=CodeByAzriel&show_icons=true&theme=radical)
-
----
 
 ## ✍️ Quote
 *"Innovation comes from combining creativity with code."*
