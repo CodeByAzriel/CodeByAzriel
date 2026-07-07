@@ -1,55 +1,79 @@
-# Hello, I'm Ria Azriel Bhugwandeen
-**BSc IT (Software Engineering) Graduate | Honors Student | Aspiring AI/ML & Full-Stack Developer**  
-Passionate about building meaningful web and mobile applications, exploring 4IR technologies, and creating projects that blend creativity and code.  
+# Hi, I'm Ria Azriel Bhugwandeen 
+
+**BSc Information Technology (Software Engineering) Graduate**🎓
+
+**Software Engineering Honours Student**💻
+
+I enjoy turning data into insights, solving technical problems, and building software that makes everyday work simpler.
+
+Currently exploring data analytics, SQL, Python, and modern software technologies while growing my skills in product support and software engineering.
 
 ---
 
-## 🔹 About Me
-- Love crafting **web experiences** and **digital solutions** that make life easier.  
-- Enjoy exploring **microcontrollers**, embedded systems, and innovative tech experiments.  
-- Strong foundation in **software engineering modules**: Web Development, Mobile Apps & Web Services, 4IR Technologies, Research Methodology, Operating Systems, Object-Oriented Design, Business & Enterprise Programming.  
+## about me
+
+- ☁️ Passionate about data, technology, and continuous learning
+- 📊 Interested in Data Analytics & Business Intelligence
+- 🐍 Enjoy working with Python and SQL
+- 💻 Enjoy software engineering and problem solving
+- 🌱 Currently learning cloud technologies, APIs, and data tools
+- 📚 Honours student researching technology and innovation
 
 ---
 
-## 🤝 Collaboration
-- Open to **AI & ML projects**, Full-Stack development, and innovative tech solutions.  
-- Interested in contributing to **open-source initiatives** with real-world impact.  
-- Love collaborating on **projects that merge design, technology, and usability**.  
+## tech
+
+### Languages
+
+Python • SQL • Java • C++ • PHP • JavaScript
+
+### Web
+
+HTML • CSS
+
+### Tools
+
+Git • GitHub • VS Code • Android Studio • MySQL
+
+### Currently Learning
+
+- Power BI
+- Advanced SQL
+- Data Analysis
+- Cloud Fundamentals
+- APIs
+- AI Fundamentals
 
 ---
 
-## 🛠️ Skills & Tech Stack
-**Programming & Development:** Python • Java • C++ • PHP • SQL • HTML5 • CSS3 • JavaScript • Flutter • Android Studio  
-**Frameworks & Tools:** Django • Django REST Framework • FastAPI • Git • GitHub • REST APIs  
-**Other Tech:** Cloud (AWS/Azure) • Microcontrollers • Networking • IT Maintenance • Data Analysis  
+## current interests
+
+- Data Analytics
+- Product Support Engineering
+- Business Intelligence
+- Software Engineering
+- Process Automation
+- Technical Problem Solving
 
 ---
 
-## 📚 Learning
-- Advanced **data structures & algorithms**  
-- **Machine Learning & AI** (TensorFlow, PyTorch, scikit-learn)  
-- **REST API development** and full-stack integrations  
-- Emerging **4IR tech**: IoT, automation, AI applications in Africa  
+## currently working on
+
+- Personal portfolio
+- Python projects
+- SQL practice
+- Data analysis projects
+- Honours research
 
 ---
 
-## 💬 Ask Me About
-- Full-stack web & mobile development  
-- AI & ML applications in practical projects  
-- Academic projects vs. real-world tech applications  
-- Tech trends shaping digital transformation  
+## let's connect
+
+💼 LinkedIn  
+www.linkedin.com/in/ria-azriel-bhugwandeen-350368274
+
+📧 riaazriel13@gmail.com
 
 ---
 
-## 🌟 Fun Fact
-I’m fascinated by how **AI and tech innovations can simplify human tasks**, turning creative ideas into tangible, impactful projects.  
-
----
-
-## 🌐 Connect with Me
-[LinkedIn](https://www.linkedin.com/in/ria-azriel-bhugwandeen-350368274/) • [Email](mailto:riaazriel13@gmail.com)  
-
-
-
-## ✍️ Quote
-*"Innovation comes from combining creativity with code."*
+> *"Keep learning. Keep building. Stay curious."*
