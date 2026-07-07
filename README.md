@@ -1,5 +1,5 @@
-# ✨ Hello, I'm Ria Azriel Bhugwandeen
-👩‍💻 **BSc IT (Software Engineering) Graduate | Honors Student | Aspiring AI/ML & Full-Stack Developer**  
+# Hello, I'm Ria Azriel Bhugwandeen
+**BSc IT (Software Engineering) Graduate | Honors Student | Aspiring AI/ML & Full-Stack Developer**  
 Passionate about building meaningful web and mobile applications, exploring 4IR technologies, and creating projects that blend creativity and code.  
 
 ---
